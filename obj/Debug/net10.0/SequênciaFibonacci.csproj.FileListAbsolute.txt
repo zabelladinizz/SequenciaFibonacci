@@ -1,0 +1,14 @@
+C:\Users\Ronei Saraiva\source\repos\SequênciaFibonacci\SequênciaFibonacci\bin\Debug\net10.0\SequênciaFibonacci.exe
+C:\Users\Ronei Saraiva\source\repos\SequênciaFibonacci\SequênciaFibonacci\bin\Debug\net10.0\SequênciaFibonacci.deps.json
+C:\Users\Ronei Saraiva\source\repos\SequênciaFibonacci\SequênciaFibonacci\bin\Debug\net10.0\SequênciaFibonacci.runtimeconfig.json
+C:\Users\Ronei Saraiva\source\repos\SequênciaFibonacci\SequênciaFibonacci\bin\Debug\net10.0\SequênciaFibonacci.dll
+C:\Users\Ronei Saraiva\source\repos\SequênciaFibonacci\SequênciaFibonacci\bin\Debug\net10.0\SequênciaFibonacci.pdb
+C:\Users\Ronei Saraiva\source\repos\SequênciaFibonacci\SequênciaFibonacci\obj\Debug\net10.0\SequênciaFibonacci.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ronei Saraiva\source\repos\SequênciaFibonacci\SequênciaFibonacci\obj\Debug\net10.0\SequênciaFibonacci.AssemblyInfoInputs.cache
+C:\Users\Ronei Saraiva\source\repos\SequênciaFibonacci\SequênciaFibonacci\obj\Debug\net10.0\SequênciaFibonacci.AssemblyInfo.cs
+C:\Users\Ronei Saraiva\source\repos\SequênciaFibonacci\SequênciaFibonacci\obj\Debug\net10.0\SequênciaFibonacci.csproj.CoreCompileInputs.cache
+C:\Users\Ronei Saraiva\source\repos\SequênciaFibonacci\SequênciaFibonacci\obj\Debug\net10.0\SequênciaFibonacci.dll
+C:\Users\Ronei Saraiva\source\repos\SequênciaFibonacci\SequênciaFibonacci\obj\Debug\net10.0\refint\SequênciaFibonacci.dll
+C:\Users\Ronei Saraiva\source\repos\SequênciaFibonacci\SequênciaFibonacci\obj\Debug\net10.0\SequênciaFibonacci.pdb
+C:\Users\Ronei Saraiva\source\repos\SequênciaFibonacci\SequênciaFibonacci\obj\Debug\net10.0\SequênciaFibonacci.genruntimeconfig.cache
+C:\Users\Ronei Saraiva\source\repos\SequênciaFibonacci\SequênciaFibonacci\obj\Debug\net10.0\ref\SequênciaFibonacci.dll
